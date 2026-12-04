@@ -1,0 +1,39 @@
+# Node + React Native
+node_modules/
+.expo/
+.expo-shared/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Go Binaries
+*.exe
+*.out
+
+# Logs & dumps
+*.log
+
+# macOS
+.DS_Store
+
+# Databases
+*.db
+
+# Docker volume data
+backend/docker-data/
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+
+# Firebase service account credentials
+*serviceAccountKey*.json
+*firebase-adminsdk*.json
